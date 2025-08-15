@@ -13,3 +13,6 @@ La cocina Francesa es famosa por sus sabores y alto reconocimiento a lo largo de
 - Kir.
 - Calvados.
 
+## Consejos
+- Es comun hacer la comida mas completa al medio dia.
+- Importante Considerar los horarios para la atmosfera al comer.
