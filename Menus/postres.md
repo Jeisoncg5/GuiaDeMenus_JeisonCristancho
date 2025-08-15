@@ -13,3 +13,5 @@ La cocina de postres ofrece platos dulces como salados que sirven para el final 
 - Cafe.
 - Moscato o Sauternes.
 
+## Consejos
+- Evitar consumir Demaciado dulce ya que es malo para tu salud.
