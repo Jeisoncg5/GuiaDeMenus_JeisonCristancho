@@ -8,3 +8,8 @@ La cocina Mediterranea se caracterisa por su uso de abundante aceite de oliva, v
 - **Ensalada Griega**: Combinacion refrescante de tomate, pepino, cebolla y aceitunas.
 - **Gazpacho**: Guiso abundate de frijoles blancos,carne de cerdo y tocino.
 
+## Bebidas Recomendadas
+- Vinos.
+- Cocteles.
+- Tès.
+
