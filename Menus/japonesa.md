@@ -13,4 +13,6 @@ La cocina mexicana es famosa por sus sabores Exoticos y auténticos, basados en 
 - Shocun.
 - Kirin Ichiban (Cervesa).
 
-
+## Consejos
+- Trata de Experimentar nuevos sabores ya que en Japon se pueden encontrar diversos de ellos.
+- Se respetuoso frente a la cultura Japonesa.
