@@ -7,3 +7,9 @@ La cocina Vegetariana esta basada en una dieta libre de productos derivados de a
 - **vegetales**: Verduras.
 - **Granos integrales**: Arroz, frijoles, lentejas.
 - **Semillas y nueces**: Semillas y nueces
+
+## Bebidas Recomendadas
+- Bebidas a base de Frutos.
+- Bebidas a base de semillas.
+- Tès.
+
