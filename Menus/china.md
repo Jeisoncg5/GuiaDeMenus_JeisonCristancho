@@ -8,3 +8,8 @@ La cocina china es famosa por sus sabores y su equilibrio de sabores, y sus tecn
 - **Arroz frito**: Arroz frito.
 - **Kung pao**: Pollo agridulce.
 
+## Bebidas Recomendadas
+- Huangjiu.
+- Vino de Arroz.
+- Baijiu.
+
