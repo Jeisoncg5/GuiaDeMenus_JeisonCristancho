@@ -8,3 +8,8 @@ La cocina Francesa es famosa por sus sabores y alto reconocimiento a lo largo de
 - **Boeuf Bourguignon**: Estofado de carne de res con cocinado en vino tinto.
 - **Cassoulet**: Guiso abundate de frijoles blancos,carne de cerdo y tocino.
 
+## Bebidas Recomendadas
+- Pastis.
+- Kir.
+- Calvados.
+
