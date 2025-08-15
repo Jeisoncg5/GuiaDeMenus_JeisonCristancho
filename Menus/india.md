@@ -13,3 +13,6 @@ La cocina India es famosa por sus sabores Exoticos y su exceso en el uso de cond
 - Masala Chai.
 - Lassi.
 
+## Consejos
+- Ten mucho cuidado frente al lugar donde consumes alimentos ya que en india se maneja poco el aseo en ese sentido
+- Ten en cuenta que algunas comidas no son para tu estomago por lo fuerte que pueden llehar a ser.
