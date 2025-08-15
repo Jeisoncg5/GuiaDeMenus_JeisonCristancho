@@ -8,3 +8,8 @@ La cocina de postres ofrece platos dulces como salados que sirven para el final 
 - **Tiramisu**: Pastel frio que se monta en capas.
 - **Gelatina**: Alimento solido/liquido ideal para cualquier momento.
 
+## Bebidas Recomendadas
+- Vinos Dulces.
+- Cafe.
+- Moscato o Sauternes.
+
