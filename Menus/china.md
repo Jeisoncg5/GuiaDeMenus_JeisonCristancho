@@ -13,3 +13,6 @@ La cocina china es famosa por sus sabores y su equilibrio de sabores, y sus tecn
 - Vino de Arroz.
 - Baijiu.
 
+## Consejos
+- El sabor de las bebidas puede variar segun la marca y la elaboracion.
+- Se respetuoso frente a la cultura China.
