@@ -14,3 +14,6 @@ La cocina mexicana es famosa por sus sabores picantes y auténticos, basados en 
 - Horchata.
 - Tequila.
 
+## Consejos
+- Trata de probar las mismas comidas pero de distintas culturas de mexico.
+- Evita comer mucho picante si no lo soportas.
