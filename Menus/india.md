@@ -8,3 +8,8 @@ La cocina India es famosa por sus sabores Exoticos y su exceso en el uso de cond
 - **pollo tandoori**: Pollo marinado en especias y Horneado.
 - **Tikka masala**: Curry de pollo.
 
+## Bebidas Recomendadas
+- Fenny.
+- Masala Chai.
+- Lassi.
+
