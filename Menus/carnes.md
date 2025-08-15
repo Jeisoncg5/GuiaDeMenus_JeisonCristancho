@@ -8,3 +8,8 @@ La cocina de carnes son una parte fundamental de muchas culturas culinarias y of
 - **pinchos morunos**: carne, pollo, papa, yuca.
 - **Tonkatsu**: cerdo Empanado.
 
+## Bebidas Recomendadas
+- Bebidas Alcoholicas.
+- Bebidas no Alcoholicas.
+- Cualquier bebida a base de frutas.
+
