@@ -8,3 +8,9 @@ La cocina mexicana es famosa por sus sabores Exoticos y auténticos, basados en 
 - **Ramen**: Caldo con fideos, trozos de carne y otros condimentos.
 - **Tempura**: Fritura  con harina, huevo y agua helada.
 
+## Bebidas Recomendadas
+- Sake.
+- Shocun.
+- Kirin Ichiban (Cervesa).
+
+
