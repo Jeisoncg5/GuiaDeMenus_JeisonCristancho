@@ -13,3 +13,6 @@ La cocina Mediterranea se caracterisa por su uso de abundante aceite de oliva, v
 - Cocteles.
 - Tès.
 
+## Consejos
+- Evitar alimentos procesados.
+- Disfruta de las comidas.
