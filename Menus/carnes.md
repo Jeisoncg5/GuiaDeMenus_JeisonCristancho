@@ -13,3 +13,6 @@ La cocina de carnes son una parte fundamental de muchas culturas culinarias y of
 - Bebidas no Alcoholicas.
 - Cualquier bebida a base de frutas.
 
+## Consejos
+- Evitar consumir carne en mal estado.
+- Evita consumir carne en un mal termino o muy cruda o bastante cocinada.
