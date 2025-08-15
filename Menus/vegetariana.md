@@ -13,3 +13,6 @@ La cocina Vegetariana esta basada en una dieta libre de productos derivados de a
 - Bebidas a base de semillas.
 - Tès.
 
+## Consejos
+- Evitar consumir alimentos derivados de animales.
+- Respetar Estilo de vida vegetariano.
